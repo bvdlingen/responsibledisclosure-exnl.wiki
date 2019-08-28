@@ -20,3 +20,20 @@ Wat wij beloven:
 * Als dank voor uw hulp bieden wij een beloning aan voor elke melding van een ons nog onbekend beveiligingsprobleem. De grootte van de beloning bepalen wij aan de hand van de ernst van het lek en de kwaliteit van de melding met een beloning.
 
 Wij streven er naar om gemelde problemen zo snel mogelijk op te lossen en wij worden graag betrokken bij een eventuele publicatie over het probleem nadat het is opgelost. 
+
+`-----BEGIN PGP PUBLIC KEY BLOCK-----
+Version: Mailvelope v4.1.0
+Comment: https://www.mailvelope.com
+
+xjMEXWPi2RYJKwYBBAHaRw8BAQdAPtLXPK0TYZv3sPIriXQto/iZjJHDOsZ7
+4wqfXRT+bDXNOkJlcnQgdmFuIGRlciBMaW5nZW4gIDxidmFuZGVybGluZ2Vu
+QGV4Y2x1c2l2ZS1uZXR3b3Jrcy5ubD7CdwQQFgoAHwUCXWPi2QYLCQcIAwIE
+FQgKAgMWAgECGQECGwMCHgEACgkQUjXgGthmsfq0PQD+MM6kMW+yAk0fUivH
+YfSVZgIIFNdApS1SCgyzdoAeJpMA/04FPGZRQDPoZFpbcPfObZUaspwRZNIt
+n66D9ln+SmQOzjgEXWPi2RIKKwYBBAGXVQEFAQEHQCigAMgLs5gn5/mRgSTT
+t3L2ZPO91jQIuZaNMZtZ4YM4AwEIB8JhBBgWCAAJBQJdY+LZAhsMAAoJEFI1
+4BrYZrH6CQ8BAMKZmTXhLBp3OpBWSxbyFT9ZWpZOLX3bYkB7rXy2zo4PAQCH
+a59fECrdDyLLuCtfXccDwI32oYl6oNAQJjiUEwrzAQ==
+=nP1V
+-----END PGP PUBLIC KEY BLOCK-----
+`
